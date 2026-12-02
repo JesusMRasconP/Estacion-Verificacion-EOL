@@ -1,4 +1,4 @@
-# Estación de Verificación End-of-Line (EOL) — Control PLC & Digital Twin.Rev1.0
+# Estación de Verificación End-of-Line (EOL) — Control PLC & Digital Twin
 
 ![Estado](https://img.shields.io/badge/Estado-Rev_1.0_PLC_Validado-brightgreen)
 ![PLC](https://img.shields.io/badge/PLC-Studio_5000_Logix_Designer-blue)
