@@ -40,7 +40,7 @@ La lógica está modularizada en rutinas dedicadas para facilitar el diagnóstic
 3. **`Paso 30 - 40` — Posicionamiento y Sujeción:** Detección en estación de prueba (`SensorPosicion`), activación de `PistonSujecion` y lectura estabilizada de bits del sensor de visión.
 4. **`Paso 50 - 70` — Clasificación y Salida:** Liberación de pieza; si el resultado es **OK**, continúa hacia `SensorEOL` y suma a `ContadorOK`; si es **NOK**, activa `PistonRechazo` hacia la rampa de descarte y suma a `ContadorNOK`.
 
----
+<!-----
 
 ## Documentación del Código Escalera
 
@@ -51,7 +51,7 @@ Los diagramas completos exportados desde Studio 5000 se encuentran disponibles p
 * [`R02_Manual.pdf`](./02_Ladder_Documentation/R02_Manual.pdf)
 * [`R03_Varios.pdf`](./02_Ladder_Documentation/R03_Varios.pdf)
 * [`R04_Metricas.pdf`](./02_Ladder_Documentation/R04_Metricas.pdf)
-
+-->
 ---
 
 ## Simulación y Pantalla HMI (Rev 2.0 — En desarrollo)
