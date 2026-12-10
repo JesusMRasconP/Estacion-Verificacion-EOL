@@ -27,7 +27,7 @@ La lógica está modularizada en seis rutinas dedicadas para facilitar el diagn�
 | **`R00_MainRutine`** | Rutina maestra encargada de la ejecución ordenada (`JSR`) de las subrutinas de control, arbitraje, seguridad, métricas y alarmas. |
 | **`R01_Automatico`** | Máquina de estados finitos (`Secuenciador` de pasos `0` a `80`) que gobierna el ciclo continuo: admisión con paro automático por tiempo muerto (`Timer[0]`), retención de flujo (`PistonPaso`), sujeción, evaluación de visión y desvío de rechazo. |
 | **`R02_Manual`** | Capa de arbitraje mutuamente excluyente entre modo Automático y Manual (`AutomaticoManual`), acondicionada por `PermisivosSeguridad` antes de escribir hacia los actuadores. |
-| **`R03_Varios`** | Gestión de cadena de seguridad (`ParoEmergencia`, `CortinaSeguridad`, `PermisivosSeguridad`), lógica de paro/reinicio (`LuzRojaParo`, `BotonReinicio`), control de torreta luminosa y unificación de salidas de bandas. |
+| **`R03_Varios`** | Gestión de cadena de seguridad (`ParoEmergencia` y `PermisivosSeguridad`), lógica de paro/reinicio (`LuzRojaParo`, `BotonReinicio`), control de torreta luminosa y unificación de salidas de bandas. |
 | **`R04_Metricas`** | Contadores de producción (`ContadorOK`, `ContadorNOK`) protegidos mediante flancos únicos (`[ONS]`), cálculo de `TotalPiezas` y reinicio de lote (`ReinicioContadores`). |
 | **`R05_Alarmas`** | Supervisión y enclavamiento de fallas críticas (paro de emergencia, cortina de seguridad, falla de carrera en pistón de rechazo y atasco en banda) con rearme seguro mediante `BotonReinicio`. |
 
