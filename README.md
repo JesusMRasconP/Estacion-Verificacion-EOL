@@ -74,8 +74,8 @@ Los diagramas completos exportados desde Studio 5000 se encuentran disponibles p
 
 ## Demostración y Entregables (`v2.0.0`)
 
+* [x] Lógica modular PLC (`R00` – `R04`) validada en puesta en marcha virtual.
 * [ ] Rutina R_05 Alarmas, logica de control y monitoreo en HMI.
-* [ ] Lógica modular PLC (`R00` – `R05`) validada en puesta en marcha virtual.
 * [ ] Interfaz HMI de 5 pantallas bajo lineamientos ISA-101 (`FactoryTalk View ME`).
 * [ ] Gemelo digital funcional en `Factory I/O` con simulación de fallas y ciclo continuo.
-* [ ] Video demostrativo adjunto en el [Release v1.0.0](../../releases/tag/v1.0.0) (ciclo OK/NOK, bloqueo Auto/Manual y gestión de alarmas).
+* [ ] Video demostrativo adjunto.
